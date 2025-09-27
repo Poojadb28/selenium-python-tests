@@ -1,0 +1,50 @@
+1) File Name:test_owner_login_page.py
+   command to run the above file:pytest test_owner_login_page.py --html=reports/test_owner_login.html --self-contained-html
+
+2)File Name:test_owner_invalid_login.py
+    command to run the above file:pytest test_owner_invalid_login.py --html=reports/test_owner_invalid_login.html --self-contained-html
+
+3)File Name:test_forgot_password.py
+    command to run the above file:pytest -s test_forgot_password.py --html=reports/test_forgot_password.html --self-contained-html
+
+4)File Name:test_add_property.py
+    command to run the above file:pytest test_add_property.py --html=reports/test_add_property.html --self-contained-html
+
+5)File Name:test_your_profile.py
+    command to run the above file:pytest test_your_profile.py --html=reports/test_your_profile.html --self-contained-html
+
+6)File Name:test_logout_functionality.py
+    command to run the above file:pytest test_logout_functionality.py --html=reports/test_logout_functionality.html --self-contained-html
+
+7)File Name:test_home_details.py
+    command to run the above file:pytest test_home_details.py --html=reports/test_home_details.html --self-contained-html
+
+8)File Name:test_edit_update_homedetails.py
+    command to run the above file: pytest test_edit_update_homedetails.py --html=reports/test_edit_update_homedetails.html --self-contained-html
+
+9)File Name:test_appliance_details.py
+    command to run the above file: pytest test_appliance_details.py --html=reports/test_appliance_details.html --self-contained-html
+
+10)File Name:test_edit_update_appliancedetails.py
+    command to run the above file: pytest test_edit_update_appliancedetails.py --html=reports/test_edit_update_appliancedetails.html --self-contained-html
+
+11)File Name:test_add_appliance.py
+    command to run the above file: pytest test_add_appliance.py --html=reports/test_add_appliance.html --self-contained-html
+
+12)File Name:test_duplicate_add_property.py
+    command to run the above file: pytest test_duplicate_add_property.py --html=reports/test_duplicate_add_property.html --self-contained-html
+
+
+
+
+
+
+
+
+
+
+
+To get Allure Report:
+
+Run:pytest --alluredir=allure-results
+    allure serve allure-results

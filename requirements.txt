@@ -1,0 +1,6 @@
+selenium
+chrome driver
+pytest
+pytest-html
+webdriver-manager
+pytest-selenium                                                                                                                                         
